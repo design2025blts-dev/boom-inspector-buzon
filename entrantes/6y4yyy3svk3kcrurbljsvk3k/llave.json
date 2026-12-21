@@ -1,0 +1,1 @@
+{"v":1,"alg":"ECDH-ES P-256 + HKDF-SHA256 + AES-256-GCM","epk":{"kty":"EC","crv":"P-256","x":"EC3DPtzUogvWbDl7TBz8GmCFOJ785bUAZIX7Cn4VSzM","y":"YmFHcU3WW605PnPtoBQqQxkFCfnCtSq93bqxTfhUMnY"}}
